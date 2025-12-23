@@ -1,0 +1,11 @@
+Nama: Windi Dwi Astuti
+Submission: Story App (SPA + PWA + Push Notification + IndexedDB)
+
+Deskripsi:
+Aplikasi Story App berbasis Single Page Application (SPA) yang menampilkan data cerita dari Story API Dicoding pada peta digital. Aplikasi mendukung fitur tambah story dengan upload gambar dan pemilihan lokasi melalui peta, menerapkan aksesibilitas standar, push notification, Progressive Web App (PWA) dengan mode offline, serta penyimpanan data menggunakan IndexedDB.
+
+URL Deployment:
+https://appstorry.netlify.app/
+
+VAPID Public Key:
+BCCs2eonMI-6H2ctvFaWg-UdDv387Vno_bzUzALpB442r2lCnsHmtrx8biyPi_E-1fSGABK_Qs_GlvPoJJqxbk

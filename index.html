@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Berbagi Cerita</title>
+
+  <link rel="manifest" href="/manifest.json" />
+  <script type="module" src="/src/pages/home.js" defer></script>
+</head>
+
+<body>
+  <!-- ===== HEADER ===== -->
+  <header>
+    <h1>Berbagi Cerita</h1>
+
+    <button id="btnEnableNotif">Aktifkan Notifikasi</button>
+    <button id="btnLogout">Logout</button>
+  </header>
+
+  <!-- ===== PETA CERITA (NAIK KE ATAS) ===== -->
+  <section>
+    <h2>Peta Cerita</h2>
+    <div id="storyMap">
+      <!-- map / leaflet / google map -->
+    </div>
+  </section>
+
+  <!-- ===== PETA DIGITAL ===== -->
+  <section>
+    <h2>Peta Digital</h2>
+    <div id="digitalMap">
+      <!-- map tambahan -->
+    </div>
+  </section>
+
+  <!-- ===== DAFTAR STORY ===== -->
+  <main>
+    <section>
+      <h2>Daftar Cerita</h2>
+
+      <div id="storiesContainer">
+        <!-- story dari API -->
+      </div>
+    </section>
+  </main>
+</body>
+</html>
